@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘星空占卜</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+    <div class="container">
+        <header>
+            <h1>✨ 星空運勢占卜 ✨</h1>
+            <p>閉上雙眼，在心中默念你的問題，然後點擊按鈕，看見宇宙給你的指引。</p>
+        </header>
+        
+        <main>
+            <div id="start-section" class="active">
+                <button id="draw-btn" class="mystic-btn">開始占卜</button>
+            </div>
+
+            <div id="loading-section" class="hidden">
+                <div class="crystal-ball">🔮</div>
+                <p>宇宙能量讀取中...</p>
+            </div>
+
+            <div id="result-section" class="hidden">
+                <h2 id="result-title">大吉</h2>
+                <div class="result-card">
+                    <div class="aspect">
+                        <span class="icon">💼</span>
+                        <div class="content">
+                            <h3>工作</h3>
+                            <p id="result-work">順利發展，有晉升機會。</p>
+                        </div>
+                    </div>
+                    <div class="aspect">
+                        <span class="icon">📚</span>
+                        <div class="content">
+                            <h3>學業</h3>
+                            <p id="result-study">逢考必過，學習效率高。</p>
+                        </div>
+                    </div>
+                    <div class="aspect">
+                        <span class="icon">❤️</span>
+                        <div class="content">
+                            <h3>愛情</h3>
+                            <p id="result-love">桃花盛開，遇見理想型。</p>
+                        </div>
+                    </div>
+                    <div class="aspect">
+                        <span class="icon">💰</span>
+                        <div class="content">
+                            <h3>金錢</h3>
+                            <p id="result-money">財源廣進，投資有回報。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="conclusion">
+                    <p id="result-conclusion">這是一個美好的開始！</p>
+                </div>
+                <button id="retry-btn" class="mystic-btn outline">再占卜一次</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 神秘星空占卜由您專屬設計</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
